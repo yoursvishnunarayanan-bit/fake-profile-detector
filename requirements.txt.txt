@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+
+Your project folder should now look like this:
+
+
+fake-profile-project/
+├── app.py
+├── instagram_profiles.csv
+└── requirements.txt
